@@ -78,17 +78,6 @@ pip install pandas numpy matplotlib seaborn scikit-learn
 
 Upload the dataset and run all notebook cells.
 
-💾 Saving & Loading Model
-
-The trained model is stored as a .pkl file:
-
-import joblib
-joblib.dump(model, "gold_model.pkl")
-
-
-To load the model:
-
-model = joblib.load("gold_model.pkl")
 
 📌 Future Improvements
 
